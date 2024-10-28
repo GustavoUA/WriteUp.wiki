@@ -1,3 +1,7 @@
+
+<img width="759" alt="image" src="https://github.com/user-attachments/assets/a629450e-f669-41d8-b593-0e653229417c">
+
+
 Primero realizaremos un nmap, **nmap -p- --open -sS -sC -sV --min-rate 2000 -n -vvv -Pn IP** , donde descubriremos los puertos **80,135,139,445**
 
 <img width="191" alt="image" src="https://github.com/user-attachments/assets/d2688fb7-701a-48c1-8919-9b0465a6ae9b">
