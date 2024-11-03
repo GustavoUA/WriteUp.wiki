@@ -1,7 +1,7 @@
 <img width="496" alt="image" src="https://github.com/user-attachments/assets/0c12965a-91bd-465b-9103-edc7737161a8">
 
 Realizamos un nmap 
-**map -p- --open -sS -sC -sV --min-rate 2000 -n -vvv -Pn 172.17.0.2 ** y descubrimos los siguientes puertos.
+**map -p- --open -sS -sC -sV --min-rate 2000 -n -vvv -Pn 172.17.0.2** y descubrimos los siguientes puertos.
 
 <img width="281" alt="image" src="https://github.com/user-attachments/assets/0786e658-75b2-4c58-b9c8-5920db46f96e">
 
