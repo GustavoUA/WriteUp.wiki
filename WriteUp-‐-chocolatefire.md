@@ -55,7 +55,7 @@ Modificandolo ya que debemos hacerlo con el usuario que nos indican
 <img width="385" alt="image" src="https://github.com/user-attachments/assets/8092cb2e-1b81-4225-a686-844b336f43bf">
 
 
-y como observamos ya hemos escalado al usuario "pinnguinacio"
+y como observamos ya hemos escalado al usuario "pinguinacio"
 
 <img width="61" alt="image" src="https://github.com/user-attachments/assets/d4c642c7-d8af-420d-a186-8a751e6d058c">
 
