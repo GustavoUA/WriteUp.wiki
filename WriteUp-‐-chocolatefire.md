@@ -5,7 +5,7 @@ Realizamos un nmap
 
 <img width="281" alt="image" src="https://github.com/user-attachments/assets/0786e658-75b2-4c58-b9c8-5920db46f96e">
 
-Posteriormente analizamos el nmpa y descubrimos que corre un web server en el puerto 9090
+Posteriormente analizamos el nmap y descubrimos que corre un web server en el puerto 9090
 
 
 <img width="348" alt="image" src="https://github.com/user-attachments/assets/ff6df62c-74da-4d77-b5ad-0f47ff206b13">
