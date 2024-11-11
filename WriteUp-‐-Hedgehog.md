@@ -21,7 +21,8 @@ Así que, haremos una fuerza bruta con **hydra**, usaremos **tails** como usuari
 Ahora accederemos por **ssh**, para este cometido haremos **ssh tails@172.17.0.2** y pondremos la contraseña obtenida anteriormente.
 
 
-<img width="388" alt="image" src="https://github.com/user-attachments/assets/ef76a326-a5fe-44f2-9beb-d297b43d95c1">
+<img width="334" alt="image" src="https://github.com/user-attachments/assets/1deea36e-a44a-4512-bfb6-5ec3c4899367">
+
 
 ya hemos ganado acceso como usuario, ahora debemos escalar privilegios, **sudo -l** 
 
