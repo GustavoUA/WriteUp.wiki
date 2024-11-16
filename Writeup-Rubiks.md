@@ -63,6 +63,50 @@ Obteniendo un usuario que se llama **luisillo**, así que le doy permisos al id_
 
 
 
+<img width="137" alt="image" src="https://github.com/user-attachments/assets/d5375057-fd50-4241-a424-0ad350448ead">
+
+
+
+Ahora entramos como usuario **ssh luisillo@172.17.0.2 -i id_rsa**
+
+
+<img width="292" alt="image" src="https://github.com/user-attachments/assets/aef4e026-7580-4401-abef-f65d863d0467">
+
+
+
+Ahora toca escalar privilegios **sudo -l**
+
+
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/d3d0ed28-ae6a-4441-8800-040c900a2418">
+
+
+Tras ver el binario, lo busque en GTFOBINS pero no existe, así que decidí realizar un **cat /bin/cube**
+
+
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/eea9473f-b4aa-4600-9242-49a3a3d3e3f7">
+
+
+Veo que si el número es igual a 666 dara número correcto, para comprobarlo ejecuto el script ** sudo /bin/cube**
+
+
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/ef672e49-cfda-4a0a-a654-186fdde6412d">
+
+
+Al ver que puedo ingresar cualquier cosa por teclado me aprovecho de este error, busco por google encontrando algo parecido donde indican que 
+para ejecutar una bash necesitas realizar el siguiente ejemplo: **a[$(date >&2)]+42**, con lo que, yo lo adapto para escalar privilegios de la siguiente manera **a[$(/bin/bash -p >&2)]+42**
+
+
+<img width="305" alt="image" src="https://github.com/user-attachments/assets/1b3b289d-b040-4a23-b972-0f4737720126">
+
+
+
+
+
+
+
+
+
+
 
 
 
