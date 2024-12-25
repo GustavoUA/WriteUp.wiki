@@ -178,7 +178,7 @@ Ahora vemos que permisos existen sobre estos archivos, asi que realizamos un **l
 <img width="323" alt="image" src="https://github.com/user-attachments/assets/73eed2b2-d764-4396-9d5a-4af2c475e736" />
 
 
-Abrimos el archivo con **nano systm.c** y añadimos las siguientes lineas al final dentro del **int main**, añadimos la linea **const char *command = "echo 'cristal ALL=(ALL:ALL) ALL' >> /etc/sudoers";** y la linea que lo ejecuta **system(command);**
+Abrimos el archivo con **nano systm.c** y añadimos las siguientes lineas al final dentro del **int main**, añadimos la linea **const char command = "echo 'cristal ALL=(ALL:ALL) ALL' >> /etc/sudoers";** y la linea que lo ejecuta **system(command);**
 
 
 <img width="344" alt="image" src="https://github.com/user-attachments/assets/6f21ba50-2e71-4769-80d1-568efa0dfb18" />
