@@ -110,7 +110,7 @@ el script busca archivos dentro de las carpetas o aquella carpeta que no esté v
 <img width="570" alt="image" src="https://github.com/user-attachments/assets/cc8af6e8-2bbf-4907-9ce8-60d74da162d6" />
 
 
-Ahora ponemos la máquina victima en escucha 
+Ahora ponemos la máquina victima a compartir este recurso
 
 
 <img width="570" alt="image" src="https://github.com/user-attachments/assets/29eb0e80-25cb-4bbd-9c27-511aab3eccb5" />
@@ -123,7 +123,7 @@ Y nos lo descargamos en nuestra kali **wget 172.17.0.2/.toor.jpg**
 <img width="470" alt="image" src="https://github.com/user-attachments/assets/5ff63877-59f3-4b4f-8227-e4b7594b82da" />
 
 
-lo exáminamos con **exiftool**, **exiftool .toor.jpg**, donde obtendremos una popsible contraseña
+lo exáminamos con **exiftool**, **exiftool .toor.jpg**, donde obtendremos una posible contraseña
 
 
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/7bfd3833-f91b-4558-90f9-f751562ac752" />
